@@ -21,7 +21,7 @@ services:
       retries: 15
 
   pgbouncer:
-    image: edoburu/pgbouncer:v1.26.1-p0
+    image: edoburu/pgbouncer:v1.26.2-p0
     # Settings live in the ini; these only make the entrypoint write
     # userlist.txt (a plaintext password, as scram-sha-256 needs).
     environment:
